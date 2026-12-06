@@ -1,4 +1,4 @@
-# ─────────────────────────────────────────────────────────────────────────────
+https://dasip-2027.github.io/# ─────────────────────────────────────────────────────────────────────────────
 # MY CONFERENCES. This is the only file you need to edit.
 #
 # Add a conference by copying any block below. Dates are 'YYYY-MM-DD HH:MM:SS'
@@ -394,10 +394,11 @@
   category: EDA & Circuits
   confs:
   - year: 2027
-    link: ''
+    link: 'https://dasip-2027.github.io/'
     timeline:
-    - deadline: TBD
-      comment: Add the date once the CFP is out
+    - abstract_deadline: '2026-11-04 23:59:00'
+      deadline: '2026-11-10 23:59:00'
+      decision_deadline: '2026-12-14 23:59:59'
     timezone: AoE
-    date: TBD
-    place: TBD
+    date: January 18-20, 2027
+    place: Glasgow, Scotland
