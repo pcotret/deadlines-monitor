@@ -394,7 +394,8 @@ https://dasip-2027.github.io/# ────────────────�
   category: EDA & Circuits
   confs:
   - year: 2027
-    link: 'https://dasip-2027.github.io/'
+    id: dasip2027
+    link: https://dasip-2027.github.io/
     timeline:
     - abstract_deadline: '2026-11-04 23:59:00'
       deadline: '2026-11-10 23:59:00'
